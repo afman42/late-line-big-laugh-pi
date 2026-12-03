@@ -13,7 +13,7 @@ import os
 # The chosen winning excuse line: one single short line, no extra whitespace.
 # On-subject late-for-work excuse with a sharp, believable twist.
 ENTRY_TEXT = (
-    "My calendar agreed with me, but my brain forgot to listen."
+    "Sorry I'm late. My toddler hid my keys, then charged me a biscuit to help look."
 )
 
 
